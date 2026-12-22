@@ -7,8 +7,8 @@
 <br />
 
 <p align="center">
-  <a href="https://amazingbaki.github.io/portfolio/#work">
-    <img src="./assets/featured.svg" alt="Featured projects — Kargo OS, TengeFlow, Forma Kit" width="100%" />
+  <a href="https://amazingbaki.github.io/portfolio/#craft">
+    <img src="./assets/featured.svg" alt="What I build — Fullstack Web, Mobile Apps, UI/UX Systems" width="100%" />
   </a>
 </p>
 

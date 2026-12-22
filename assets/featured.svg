@@ -1,46 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="1200" height="228" fill="none">
-  <!-- Card 1: Kargo OS -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" fill="none">
+  <!-- Card 1: Fullstack Web -->
   <g transform="translate(0 0)">
-    <rect width="384" height="228" rx="18" fill="#0B0D14" stroke="rgba(107,147,232,0.28)" stroke-width="1.2"/>
+    <rect width="384" height="220" rx="18" fill="#0B0D14" stroke="rgba(107,147,232,0.28)" stroke-width="1.2"/>
     <rect x="0" y="0" width="384" height="2" rx="1" fill="#6B93E8" fill-opacity="0.7"/>
-    <text x="24" y="38" fill="#6B93E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">FULLSTACK SAAS · 2026</text>
-    <text x="24" y="76" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">/Kargo OS</text>
-    <text x="24" y="106" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Fleet dispatch platform for 400+ trucks</text>
-    <text x="24" y="125" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">with live WebSocket routes &amp; margins.</text>
+    <text x="24" y="38" fill="#6B93E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">01 · WEB &amp; BACKEND</text>
+    <text x="24" y="76" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.5">/Fullstack Web</text>
+    <text x="24" y="108" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Web platforms, SaaS dashboards, REST</text>
+    <text x="24" y="128" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">APIs, and fast interactive websites.</text>
 
-    <rect x="24" y="148" width="336" height="56" rx="10" fill="#111420" stroke="rgba(255,255,255,0.08)"/>
-    <text x="40" y="182" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700">−38%</text>
-    <text x="112" y="172" fill="#A5A6B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">dispatch time per trip</text>
-    <text x="112" y="190" fill="#6B93E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Next.js · Node · PostgreSQL</text>
+    <rect x="24" y="154" width="336" height="42" rx="10" fill="#111420" stroke="rgba(255,255,255,0.08)"/>
+    <text x="40" y="179" fill="#6B93E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">TypeScript · React · Next.js · Node</text>
   </g>
 
-  <!-- Card 2: TengeFlow -->
+  <!-- Card 2: Mobile Apps -->
   <g transform="translate(408 0)">
-    <rect width="384" height="228" rx="18" fill="#09100D" stroke="rgba(92,184,150,0.28)" stroke-width="1.2"/>
+    <rect width="384" height="220" rx="18" fill="#09100D" stroke="rgba(92,184,150,0.28)" stroke-width="1.2"/>
     <rect x="0" y="0" width="384" height="2" rx="1" fill="#5CB896" fill-opacity="0.7"/>
-    <text x="24" y="38" fill="#5CB896" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">MOBILE FINTECH · 2025</text>
-    <text x="24" y="76" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">/TengeFlow</text>
-    <text x="24" y="106" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">iOS &amp; Android wallet with instant QR,</text>
-    <text x="24" y="125" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">biometrics &amp; offline SQLite ledger.</text>
+    <text x="24" y="38" fill="#5CB896" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">02 · IOS &amp; ANDROID</text>
+    <text x="24" y="76" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.5">/Mobile Apps</text>
+    <text x="24" y="108" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Cross-platform apps with smooth 60fps</text>
+    <text x="24" y="128" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">UI, offline storage, and store releases.</text>
 
-    <rect x="24" y="148" width="336" height="56" rx="10" fill="#101A16" stroke="rgba(255,255,255,0.08)"/>
-    <text x="40" y="182" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700">4.9★</text>
-    <text x="108" y="172" fill="#A5A6B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">App Store &amp; Play · 1.4s start</text>
-    <text x="108" y="190" fill="#5CB896" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Flutter · Swift · SQLite</text>
+    <rect x="24" y="154" width="336" height="42" rx="10" fill="#101A16" stroke="rgba(255,255,255,0.08)"/>
+    <text x="40" y="179" fill="#5CB896" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Flutter · React Native · Swift</text>
   </g>
 
-  <!-- Card 3: Forma Kit -->
+  <!-- Card 3: UI/UX & Design Systems -->
   <g transform="translate(816 0)">
-    <rect width="384" height="228" rx="18" fill="#0E0D0A" stroke="rgba(200,184,154,0.28)" stroke-width="1.2"/>
+    <rect width="384" height="220" rx="18" fill="#0E0D0A" stroke="rgba(200,184,154,0.28)" stroke-width="1.2"/>
     <rect x="0" y="0" width="384" height="2" rx="1" fill="#C8B89A" fill-opacity="0.7"/>
-    <text x="24" y="38" fill="#C8B89A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">DESIGN SYSTEM · 2025</text>
-    <text x="24" y="76" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">/Forma Kit</text>
-    <text x="24" y="106" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Accessible React component kit synced</text>
-    <text x="24" y="125" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">directly from Figma variables to CSS.</text>
+    <text x="24" y="38" fill="#C8B89A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">03 · PRODUCT DESIGN</text>
+    <text x="24" y="76" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.5">/UI/UX Systems</text>
+    <text x="24" y="108" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Prototypes, design tokens, and clean</text>
+    <text x="24" y="128" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">interfaces built directly for code.</text>
 
-    <rect x="24" y="148" width="336" height="56" rx="10" fill="#181611" stroke="rgba(255,255,255,0.08)"/>
-    <text x="40" y="182" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700">114</text>
-    <text x="100" y="172" fill="#A5A6B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">WCAG AA components · 2.6× speed</text>
-    <text x="100" y="190" fill="#C8B89A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Figma · React · Radix</text>
+    <rect x="24" y="154" width="336" height="42" rx="10" fill="#181611" stroke="rgba(255,255,255,0.08)"/>
+    <text x="40" y="179" fill="#C8B89A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Figma · Design Tokens · Motion</text>
   </g>
 </svg>
