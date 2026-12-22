@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <radialGradient id="heroGlow1" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#6B93E8" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#5CB896" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06070B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlow2" cx="14%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#C8B89A" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#06070B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#F2F1EC" fill-opacity="0.09"/>
+    </pattern>
+    <linearGradient id="ringGrad" x1="820" y1="30" x2="1120" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B93E8"/>
+      <stop offset="0.5" stop-color="#5CB896"/>
+      <stop offset="1" stop-color="#C8B89A"/>
+    </linearGradient>
+    <clipPath id="clipCard">
+      <rect width="1200" height="320" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <rect width="1200" height="320" fill="#06070B"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect width="1200" height="320" fill="url(#heroGlow1)"/>
+    <rect width="1200" height="320" fill="url(#heroGlow2)"/>
+
+    <!-- Animated Orbital Geometry on Right -->
+    <g transform="translate(955 160)">
+      <circle r="158" stroke="rgba(255,255,255,0.07)" stroke-width="1" stroke-dasharray="4 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="56s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="112" stroke="url(#ringGrad)" stroke-opacity="0.45" stroke-width="1.3"/>
+      <circle r="62" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <line x1="-185" y1="0" x2="185" y2="0" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+      <line x1="0" y1="-185" x2="0" y2="185" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+      <!-- Orbiting Nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="112" y2="0" stroke="#6B93E8" stroke-opacity="0.7" stroke-width="1.5"/>
+        <circle cx="112" cy="0" r="14" fill="#6B93E8" fill-opacity="0.22"/>
+        <circle cx="112" cy="0" r="5.5" fill="#6B93E8" stroke="#F2F1EC" stroke-width="1.5"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="36s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="112" y2="0" stroke="#5CB896" stroke-opacity="0.65" stroke-width="1.5"/>
+        <circle cx="112" cy="0" r="12" fill="#5CB896" fill-opacity="0.2"/>
+        <circle cx="112" cy="0" r="5" fill="#5CB896" stroke="#F2F1EC" stroke-width="1.5"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="240" to="600" dur="44s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="112" y2="0" stroke="#C8B89A" stroke-opacity="0.65" stroke-width="1.5"/>
+        <circle cx="112" cy="0" r="12" fill="#C8B89A" fill-opacity="0.2"/>
+        <circle cx="112" cy="0" r="5" fill="#C8B89A" stroke="#F2F1EC" stroke-width="1.5"/>
+      </g>
+
+      <!-- Center Hub -->
+      <circle r="28" fill="#0B0D16" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+      <text y="4" text-anchor="middle" fill="#F2F1EC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">DEV</text>
+    </g>
+
+    <!-- Left Editorial Content -->
+    <g transform="translate(64 58)">
+      <rect width="108" height="28" rx="8" fill="rgba(107,147,232,0.14)" stroke="rgba(107,147,232,0.42)" stroke-width="1"/>
+      <text x="54" y="18" text-anchor="middle" fill="#8FB0F4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">devbaky</text>
+
+      <text x="0" y="92" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.6">Bakyt</text>
+      <text x="0" y="132" fill="#A5A6B5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19">Fullstack, Mobile &amp; UI/UX Engineer — from Figma to production.</text>
+
+      <!-- Clean Discipline Pills -->
+      <g transform="translate(0 160)">
+        <rect width="136" height="34" rx="9" fill="#11131D" stroke="rgba(255,255,255,0.12)"/>
+        <circle cx="18" cy="17" r="3.5" fill="#6B93E8"/>
+        <text x="32" y="21.5" fill="#E4E4EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="500">Fullstack Web</text>
+
+        <rect x="148" width="134" height="34" rx="9" fill="#11131D" stroke="rgba(255,255,255,0.12)"/>
+        <circle cx="166" cy="17" r="3.5" fill="#5CB896"/>
+        <text x="180" y="21.5" fill="#E4E4EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="500">iOS &amp; Android</text>
+
+        <rect x="294" width="138" height="34" rx="9" fill="#11131D" stroke="rgba(255,255,255,0.12)"/>
+        <circle cx="312" cy="17" r="3.5" fill="#C8B89A"/>
+        <text x="326" y="21.5" fill="#E4E4EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="500">UI/UX Systems</text>
+
+        <!-- Primary Portfolio CTA Pill -->
+        <rect x="448" width="176" height="34" rx="9" fill="#F2F1EC"/>
+        <text x="536" y="21.5" text-anchor="middle" fill="#06070B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">Open Portfolio ↗</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="rgba(255,255,255,0.11)" stroke-width="1.5"/>
+</svg>

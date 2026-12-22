@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" fill="none">
+  <rect width="1200" height="184" rx="18" fill="#090A10" stroke="rgba(255,255,255,0.1)" stroke-width="1.2"/>
+
+  <!-- Column Dividers -->
+  <line x1="300" y1="24" x2="300" y2="160" stroke="rgba(255,255,255,0.07)"/>
+  <line x1="600" y1="24" x2="600" y2="160" stroke="rgba(255,255,255,0.07)"/>
+  <line x1="900" y1="24" x2="900" y2="160" stroke="rgba(255,255,255,0.07)"/>
+
+  <!-- Col 1: Web -->
+  <g transform="translate(28 32)">
+    <circle cx="8" cy="8" r="4" fill="#6B93E8"/>
+    <text x="22" y="13" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600">Web &amp; Frontend</text>
+    <g transform="translate(0 36)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B8B9C8">
+      <rect width="104" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="52" y="18" text-anchor="middle">TypeScript</text>
+      <rect x="112" width="70" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="147" y="18" text-anchor="middle">React</text>
+      <rect y="36" width="84" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="42" y="54" text-anchor="middle">Next.js</text>
+      <rect x="92" y="36" width="114" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="149" y="54" text-anchor="middle">Canvas / SVG</text>
+      <rect y="72" width="128" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="64" y="90" text-anchor="middle">Modern CSS</text>
+    </g>
+  </g>
+
+  <!-- Col 2: Mobile -->
+  <g transform="translate(328 32)">
+    <circle cx="8" cy="8" r="4" fill="#5CB896"/>
+    <text x="22" y="13" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600">Mobile Apps</text>
+    <g transform="translate(0 36)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B8B9C8">
+      <rect width="84" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="42" y="18" text-anchor="middle">Flutter</text>
+      <rect x="92" width="124" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="154" y="18" text-anchor="middle">React Native</text>
+      <rect y="36" width="96" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="48" y="54" text-anchor="middle">iOS / Swift</text>
+      <rect x="104" y="36" width="82" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="145" y="54" text-anchor="middle">SQLite</text>
+      <rect y="72" width="136" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="68" y="90" text-anchor="middle">Offline-first</text>
+    </g>
+  </g>
+
+  <!-- Col 3: Backend -->
+  <g transform="translate(628 32)">
+    <circle cx="8" cy="8" r="4" fill="#9A8CE8"/>
+    <text x="22" y="13" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600">Backend &amp; Data</text>
+    <g transform="translate(0 36)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B8B9C8">
+      <rect width="84" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="42" y="18" text-anchor="middle">Node.js</text>
+      <rect x="92" width="108" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="146" y="18" text-anchor="middle">PostgreSQL</text>
+      <rect y="36" width="72" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="36" y="54" text-anchor="middle">Redis</text>
+      <rect x="80" y="36" width="118" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="139" y="54" text-anchor="middle">REST / GraphQL</text>
+      <rect y="72" width="114" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="57" y="90" text-anchor="middle">Docker / CI</text>
+    </g>
+  </g>
+
+  <!-- Col 4: Design -->
+  <g transform="translate(928 32)">
+    <circle cx="8" cy="8" r="4" fill="#C8B89A"/>
+    <text x="22" y="13" fill="#F2F1EC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600">UI/UX &amp; Craft</text>
+    <g transform="translate(0 36)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B8B9C8">
+      <rect width="74" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="37" y="18" text-anchor="middle">Figma</text>
+      <rect x="82" width="128" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="146" y="18" text-anchor="middle">Design Tokens</text>
+      <rect y="36" width="116" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="58" y="54" text-anchor="middle">Prototyping</text>
+      <rect x="124" y="36" width="84" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="166" y="54" text-anchor="middle">WCAG AA</text>
+      <rect y="72" width="134" height="28" rx="7" fill="#12141F" stroke="rgba(255,255,255,0.09)"/><text x="67" y="90" text-anchor="middle">Motion Systems</text>
+    </g>
+  </g>
+</svg>
