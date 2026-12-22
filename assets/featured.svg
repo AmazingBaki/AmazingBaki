@@ -22,7 +22,7 @@
     <text x="24" y="128" fill="#9A9CAE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">UI, offline storage, and store releases.</text>
 
     <rect x="24" y="154" width="336" height="42" rx="10" fill="#101A16" stroke="rgba(255,255,255,0.08)"/>
-    <text x="40" y="179" fill="#5CB896" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Flutter · React Native · Swift</text>
+    <text x="40" y="179" fill="#5CB896" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Flutter · Dart · SQLite · REST</text>
   </g>
 
   <!-- Card 3: UI/UX & Design Systems -->
