@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://amazingbaki.github.io/portfolio/">
-    <img src="./assets/hero.svg" alt="devbaky — Fullstack, Mobile & UI/UX Engineer" width="100%" />
+    <img src="./assets/hero.jpg" alt="devbaky — Fullstack, Mobile & UI/UX Engineer" width="100%" />
   </a>
 </p>
 
